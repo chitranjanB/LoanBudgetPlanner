@@ -193,7 +193,7 @@ export default function BudgetLoanPlanner() {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
             <div style={card}>
               <h3 style={{ fontSize: 16, fontWeight: 600 }}>Spending Mix</h3>
-              <div style={{ height: 220 }}>
+              <div style={{ height: 320 }}>
                 <ResponsiveContainer width="100%" height="100%">
                   <PieChart>
                     <Pie data={pieData} dataKey="value" nameKey="name" outerRadius={90} label>
@@ -207,7 +207,7 @@ export default function BudgetLoanPlanner() {
             </div>
             <div style={card}>
               <h3 style={{ fontSize: 16, fontWeight: 600 }}>36-Month Cashflow Preview</h3>
-              <div style={{ height: 220 }}>
+              <div style={{ height: 320 }}>
                 <ResponsiveContainer width="100%" height="100%">
                   <LineChart data={trendData}>
                     <CartesianGrid strokeDasharray="3 3" />
